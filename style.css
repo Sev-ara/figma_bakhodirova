@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 3218px;
+    background-color: #FEFBF1;
+}
+
+.navbar {
+    width: 100%;
+    height: 68px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+.navbar ul li {
+    list-style-type: none;
+    margin-top: 27px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    line-height: 21px;
+}
+
+.sahifa-1 {
+    width: 100%;
+    height: 572px;
+}
+
+#bulut {
+    margin-top: 120px;
+    margin-left: 72px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 11px;
+    line-height: 44px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #703412;
+}
+
+#For {
+    margin-top: 65px;
+    margin-left: 72px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 80px;
+    line-height: 88px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+.sahifa {
+    width: 100%;
+    height: 1941px;
+}
+
+.sahifa2-sarlavha {
+    margin-left: 72px;
+    color: #703412;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 32px;
+    line-height: 41.6px;
+    letter-spacing: 0%;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+#img-1 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-1 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv1 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+#img-2 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-2 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv2 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+
+#img-3 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-3 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv3 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+#img-4 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-4 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv4 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+#img-5 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-5 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv5 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+#img-6 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-6 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv6 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+#img-7 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-7 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv7 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+
+#img-8 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-8 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv8 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+
+
+#img-9 {
+    border: 1px transparent;
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 72px;
+    border-radius: 8px;
+}
+
+#h6-9 {
+    margin-top: 12px;
+    margin-left: 72px;
+    font-size: 28px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #703412;
+}
+
+#yozuv9 {
+    margin-top: 6px;
+    margin-left: 72px;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 1.6px;
+    color: #703412;
+}
+
+.past {
+    width: 100%;
+    height: 644px;
+    background-color: #084935;
+}
+
+.p1 {
+    margin-top: 50px;
+    margin-left: 72px;
+    font-size: 12px;
+    color: #FFFFFF;
+}
+
+.future {
+    margin-top: 50px;
+    margin-left: 72px;
+    font-size: 30px;
+    color: #FFFFFF;
+}
+
+.ul {
+    display: flex;
+    margin-top: 90px;
+    margin-left: 72px;
+    font-size: 16px;
+    color: #FFFFFF;
+    gap: 100px;
+}
+
+.ul li {
+    list-style-type: none;
+}
+
+.Pattern {
+    margin-top: 90px;
+    margin-left: 72px;
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+}
+svg{
+    color: black;
+    position: absolute;right: 25px;
+    display: none;
+}
+
+
+
+/*media*/
+
+
+@media(max-width: 768px) {
+  
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    .navbar ul li{
+        font-size: 20px;
+    }
+
+    
+
+    .sahifa-1, .sahifa-2 {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #bulut {
+        text-align: center;
+    }
+
+    #For {
+        font-size: 32px;
+        line-height: 40px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .sahifa2-sarlavha {
+        font-size: 22px;
+        line-height: 28px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+  
+    .parent {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .parent div {
+        text-align: center;
+    }
+
+    .parent h6, .parent p {
+        text-align: center;
+    }
+
+    
+    .past {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .ul {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .Pattern, .future {
+        text-align: center;
+    }
+    .coment{
+        font-size: 10px;
+        text-align: center;
+        width: 100px;
+    }
+}
+@media(max-width: 576px) {
+        .navbar{
+        height: 45px; 
+        }
+        .navbar ul li{
+            display: none;
+        }
+        svg{
+            display: block;
+            margin-top: 40px;
+        }
+        .For{
+            font-size: 40px;
+        }
+        .img{
+           width: 100%;
+        }
+    }
